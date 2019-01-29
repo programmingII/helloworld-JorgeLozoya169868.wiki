@@ -5,3 +5,8 @@ Cyber Security---Cyber security consists of technologies, processes and controls
 ip table---- routear
 dhp--- puede ser dinamico y estatico
 Sistemas distribuidos- back-end y front-end
+
+Constructor--- A constructor is a special method of a class or structure in object-oriented programming that initializes an object of that type
+
+Nouns==objects
+verbs==behaviors of objects
