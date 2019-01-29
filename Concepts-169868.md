@@ -1,0 +1,4 @@
+VPN----Una red privada virtual, en inglés: Virtual Private Network, es una tecnología de red de computadoras que permite una extensión segura de la red de área local sobre una red pública o no controlada como Internet.
+E1--- es un enlace dedicado, usado en las empresas para mantener la seguridad a salvo.
+DLS--- Conexion a internet mas casera
+Cyber Security---Cyber security consists of technologies, processes and controls designed to protect systems, networks and data from cyber attacks. Effective cyber security reduces the risk of cyber attacks and protects against the unauthorised exploitation of systems, networks and technologies.
