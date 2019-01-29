@@ -2,3 +2,6 @@ VPN----Una red privada virtual, en inglés: Virtual Private Network, es una tecn
 E1--- es un enlace dedicado, usado en las empresas para mantener la seguridad a salvo.
 DLS--- Conexion a internet mas casera
 Cyber Security---Cyber security consists of technologies, processes and controls designed to protect systems, networks and data from cyber attacks. Effective cyber security reduces the risk of cyber attacks and protects against the unauthorised exploitation of systems, networks and technologies.
+ip table---- routear
+dhp--- puede ser dinamico y estatico
+Sistemas distribuidos- back-end y front-end
