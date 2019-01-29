@@ -6,6 +6,8 @@ ip table---- routear
 dhp--- puede ser dinamico y estatico
 Sistemas distribuidos- back-end y front-end
 
+Modelo entidad-relación---Es una herramienta para el modelado de datos que permite representar las entidades relevantes de un sistema de información así como sus interrelaciones y propiedades.
+
 Constructor--- A constructor is a special method of a class or structure in object-oriented programming that initializes an object of that type
 
 Nouns==objects
