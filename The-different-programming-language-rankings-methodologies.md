@@ -19,6 +19,6 @@ Based on these criteria the following search engines are qualified:
 
 The ratings are calculated by counting hits of the most popular search engines. The search query that is used is
 
-+"<language> programming"
++ "<language> programming"
 
 The number of hits determines the ratings of a language. The counted hits are normalized for each search engine for all languages in the list. In other words, all languages together have a score of 100%
