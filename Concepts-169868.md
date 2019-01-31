@@ -5,8 +5,11 @@
 >DLS--- Conexion a internet mas casera
 
 >Cyber Security---Cyber security consists of technologies, processes and controls designed to protect systems, networks and data from cyber attacks. Effective cyber security reduces the risk of cyber attacks and protects against the unauthorised exploitation of systems, networks and technologies.
+
 >ip table---- routear
+
 >dhp--- puede ser dinamico y estatico
+
 >Sistemas distribuidos- back-end y front-end
 
 >Modelo entidad-relación---Es una herramienta para el modelado de datos que permite representar las entidades relevantes de un sistema de información así como sus interrelaciones y propiedades.
@@ -14,5 +17,7 @@
 >Constructor--- A constructor is a special method of a class or structure in object-oriented programming that initializes an object of that type
 
 >Nouns==objects
+
 >verbs==behaviors of objects
+
 >[linked phrase](https://business.udemy.com/blog/top-10-tech-skills-for-2019/?utm_source=linkedin&utm_medium=social&utm_campaign=blog) Top 10 Tech skills
