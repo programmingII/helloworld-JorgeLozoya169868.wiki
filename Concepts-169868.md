@@ -10,5 +10,6 @@ Modelo entidad-relación---Es una herramienta para el modelado de datos que perm
 
 Constructor--- A constructor is a special method of a class or structure in object-oriented programming that initializes an object of that type
 
+[linked phrase](https://business.udemy.com/blog/top-10-tech-skills-for-2019/?utm_source=linkedin&utm_medium=social&utm_campaign=blog)
 Nouns==objects
 verbs==behaviors of objects
