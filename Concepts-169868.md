@@ -20,4 +20,4 @@
 
 >verbs==behaviors of objects
 
->[linked phrase](https://business.udemy.com/blog/top-10-tech-skills-for-2019/?utm_source=linkedin&utm_medium=social&utm_campaign=blog) Top 10 Tech skills
+>[linked phrase](https://business.udemy.com/blog/new-year-new-skills-10-skills-your-employees-need-in-january-2019/?utm_source=twitter&utm_medium=social&utm_campaign=blog) Top 10 Tech skills
